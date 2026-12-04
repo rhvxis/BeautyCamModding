@@ -1,0 +1,42 @@
+### disassembly 00007a6c .. 00007b08 ###
+00007a6c  nop
+00007a70  ldr x24,0x1b3c0
+00007a74  mov x0,x19
+00007a78  mov x1,x23
+00007a7c  bl 0x00013b58
+00007a80  mov x29,x29
+00007a84  bl 0x00013b94
+00007a88  mov x25,x0
+00007a8c  nop
+00007a90  ldr x1,0x1ab38
+00007a94  mov w3,#0x1
+00007a98  mov x0,x24
+00007a9c  mov x2,x25
+00007aa0  mov x4,#0x0
+00007aa4  bl 0x00013b58
+00007aa8  mov x29,x29
+00007aac  bl 0x00013b94
+00007ab0  mov x22,x0
+00007ab4  str x0,[sp, #0x8]
+00007ab8  mov x0,x25
+00007abc  bl 0x00013b70
+00007ac0  nop
+00007ac4  ldr x0,0x1b398
+00007ac8  nop
+00007acc  ldr x1,0x1ab40
+00007ad0  mov w2,#0x1
+00007ad4  bl 0x00013b58
+00007ad8  mov x29,x29
+00007adc  bl 0x00013b94
+00007ae0  mov x25,x0
+00007ae4  nop
+00007ae8  ldr x26,0x1ab48
+00007aec  adr x2,0x1bef0
+00007af0  nop
+00007af4  mov x0,x22
+00007af8  mov x1,x26
+00007afc  bl 0x00013b58
+00007b00  mov x29,x29
+00007b04  bl 0x00013b94
+00007b08  mov x28,x0
+
